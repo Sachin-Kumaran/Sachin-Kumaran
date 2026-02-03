@@ -20,4 +20,4 @@
 - Exploring React and Backend Development
 
 ## 📫 Connect With Me
-- LinkedIn: https://www.linkedin.com/in/sachin-kumaran-v
+- LinkedIn: https://www.linkedin.com/in/v-sachin-kumaran/
